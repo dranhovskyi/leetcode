@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReverseInteger")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef7e6f6c1730876517966c239c71fc864de080da")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f85e4fc1db0dc06d2b4743d336fd5379a3a4f87")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReverseInteger")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReverseInteger")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

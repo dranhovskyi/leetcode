@@ -6,20 +6,22 @@ public class Solution
     {
         int output = 0;
         List<int> outputList = new List<int>();
-        int multiplier = x < 0 ? -1 : 1; 
+        int multiplier = x < 0 ? -1 : 1;
 
-        while (x / 10 >= 0 && x % 10 != 0)
+        if (x < 0) x *= -1;
+
+        while (x != 0)
         {
             int leftover = x % 10;
             outputList.Add(leftover);
             x /= 10;
         }
 
-        int outputListLength = outputList.Count;
         for (int j = 0; j < outputList.Count; j++)
         {
-            outputListLength -= 1;
-            output += outputList[j] * (int)Math.Pow(10, outputListLength);
+            if (output > int.MaxValue / 10 || output < int.MinValue / 10) return 0;
+
+            output = output * 10 + outputList[j];
         }
         
         return output * multiplier;
