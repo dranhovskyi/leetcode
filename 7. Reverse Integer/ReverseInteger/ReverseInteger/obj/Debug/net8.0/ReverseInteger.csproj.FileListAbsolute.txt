@@ -1,0 +1,15 @@
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/bin/Debug/net8.0/ReverseInteger
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/bin/Debug/net8.0/ReverseInteger.deps.json
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/bin/Debug/net8.0/ReverseInteger.runtimeconfig.json
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/bin/Debug/net8.0/ReverseInteger.dll
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/bin/Debug/net8.0/ReverseInteger.pdb
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.AssemblyInfoInputs.cache
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.AssemblyInfo.cs
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.csproj.CoreCompileInputs.cache
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.sourcelink.json
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.dll
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/refint/ReverseInteger.dll
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.pdb
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ReverseInteger.genruntimeconfig.cache
+/Users/dranhovskyi/Documents/Development/leetcode/7. Reverse Integer/ReverseInteger/ReverseInteger/obj/Debug/net8.0/ref/ReverseInteger.dll
