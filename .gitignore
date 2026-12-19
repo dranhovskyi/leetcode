@@ -1,0 +1,17 @@
+# .NET build output
+bin/
+obj/
+
+# IDEs
+.idea/
+.vs/
+*.user
+*.DotSettings.user
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store

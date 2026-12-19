@@ -1,0 +1,25 @@
+{
+  // Open any file of a problem (Program.cs / Solution.cs / *.py) and press F5.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C#: Debug current problem",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build current problem",
+      "program": "${fileDirname}/bin/Debug/net8.0/${fileDirnameBasename}.dll",
+      "cwd": "${fileDirname}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Python: Debug current file",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${fileDirname}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
