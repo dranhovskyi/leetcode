@@ -11,6 +11,7 @@ Problems/
     0001.TwoSum.csproj       # one small console project per problem
     Solution.cs              # the LeetCode solution class
     Program.cs               # runs the examples (put breakpoints here or in Solution.cs)
+    SolutionUnitTests.cs     # NUnit tests for the examples
     two_sum.py               # Python version, with its own __main__ runner
   0002.AddTwoNumbers/
   ...
@@ -30,12 +31,18 @@ the run configuration list and press Run or Debug.
 dotnet run --project Problems/0001.TwoSum
 python3 Problems/0001.TwoSum/two_sum.py
 dotnet build LeetCode.sln              # build everything
+dotnet test Problems/0001.TwoSum       # run one problem's tests
+dotnet test LeetCode.sln               # run all tests
 ```
+
+**Tests:** every C# project references `NUnit`, `NUnit3TestAdapter` and `Microsoft.NET.Test.Sdk`, so Rider shows
+run/debug buttons next to each test. `GenerateProgramFile=false` keeps `Program.cs` as the entry point, so the project
+still works with `dotnet run`.
 
 ## Add a new problem
 
 ```bash
 python3 new_problem.py 9 "Palindrome Number"
 ```
-This creates `Problems/0009.PalindromeNumber/` with the `.csproj`, `Solution.cs`, `Program.cs` and
-`palindrome_number.py`, and adds the project to `LeetCode.sln`.
+This creates `Problems/0009.PalindromeNumber/` with the `.csproj`, `Solution.cs`, `Program.cs`,
+`SolutionUnitTests.cs` and `palindrome_number.py`, and adds the project to `LeetCode.sln`.

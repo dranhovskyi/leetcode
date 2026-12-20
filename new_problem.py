@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scaffold a new LeetCode problem (C# project + Python file) and add it to LeetCode.sln.
+"""Scaffold a new LeetCode problem (C# project with NUnit tests + Python file) and add it to LeetCode.sln.
 
 Usage:
     python3 new_problem.py 9 "Palindrome Number"
@@ -12,6 +12,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+
+# Test packages added to every C# project (keep in sync with existing Problems/*/*.csproj).
+TEST_SDK_VERSION = "18.13.0"
+NUNIT_VERSION = "5.0.0"
+NUNIT_ADAPTER_VERSION = "6.4.0"
 
 
 def main() -> None:
@@ -35,9 +40,36 @@ def main() -> None:
 
   <PropertyGroup>
     <RootNamespace>LeetCode.{pascal}</RootNamespace>
+    <!-- Keep our own Program.cs as the entry point; don't let Test.Sdk generate one. -->
+    <GenerateProgramFile>false</GenerateProgramFile>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="{TEST_SDK_VERSION}" />
+    <PackageReference Include="NUnit" Version="{NUNIT_VERSION}" />
+    <PackageReference Include="NUnit3TestAdapter" Version="{NUNIT_ADAPTER_VERSION}" />
+  </ItemGroup>
+
 </Project>
+""",
+        "SolutionUnitTests.cs": f"""using NUnit.Framework;
+
+namespace LeetCode.{pascal};
+
+[TestFixture]
+public class SolutionUnitTests
+{{
+    // [TestCase(input, expected)]
+    [Test]
+    public void Test1()
+    {{
+        var solution = new Solution();
+
+        // var result = solution.Method(input);
+        // Assert.That(result, Is.EqualTo(expected));
+        Assert.Inconclusive("Add test cases from the problem examples.");
+    }}
+}}
 """,
         "Solution.cs": f"""namespace LeetCode.{pascal};
 

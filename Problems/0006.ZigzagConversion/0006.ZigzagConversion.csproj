@@ -2,6 +2,14 @@
 
   <PropertyGroup>
     <RootNamespace>LeetCode.ZigzagConversion</RootNamespace>
+    <!-- Keep our own Program.cs as the entry point; don't let Test.Sdk generate one. -->
+    <GenerateProgramFile>false</GenerateProgramFile>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="NUnit" Version="5.0.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.4.0" />
+  </ItemGroup>
 
 </Project>
