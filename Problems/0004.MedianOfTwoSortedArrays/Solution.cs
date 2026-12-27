@@ -29,6 +29,8 @@ namespace LeetCode.MedianOfTwoSortedArrays;
 
 // https://leetcode.com/problems/median-of-two-sorted-arrays/
 public class Solution {
+    /*
+     Dirty solution, not fit O(log(n+m)) complexity, it is 0(m+n) because of arrays concat operation
     public double FindMedianSortedArrays(int[] nums1, int[] nums2) {
         double median = 0;
         int[] A = [..nums1, ..nums2];
@@ -47,5 +49,25 @@ public class Solution {
         }
         
         return median;
+    }*/ 
+    
+    public double FindMedianSortedArrays(int[] nums1, int[] nums2)
+    {
+        double median = 0;
+        int m = nums1.Length;
+        int n = nums2.Length;
+        int t = m + n;
+
+        int p1 = 0;
+        int p2 = 0;
+        
+        
+
+        return median;
+    }
+
+    public int GetMin()
+    {
+        
     }
 }
