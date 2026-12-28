@@ -30,7 +30,7 @@ namespace LeetCode.MedianOfTwoSortedArrays;
 // https://leetcode.com/problems/median-of-two-sorted-arrays/
 public class Solution {
     /*
-     Dirty solution, not fit O(log(n+m)) complexity, it is 0(m+n) because of arrays concat operation
+    Dirty solution, not fit O(log(n+m)) complexity, it is 0(m+n) because of arrays concat operation
     public double FindMedianSortedArrays(int[] nums1, int[] nums2) {
         double median = 0;
         int[] A = [..nums1, ..nums2];
@@ -49,25 +49,59 @@ public class Solution {
         }
         
         return median;
-    }*/ 
+    }
+    */ 
     
-    public double FindMedianSortedArrays(int[] nums1, int[] nums2)
+    int p1, p2 = 0;
+
+    public double FindMedianSortedArrays(int[] nums1, int[] nums2) 
     {
-        double median = 0;
         int m = nums1.Length;
-        int n = nums2.Length;
+        int n = nums2.Length; 
         int t = m + n;
 
-        int p1 = 0;
-        int p2 = 0;
-        
-        
+        if (t % 2 == 0)
+        {
+            for (int i = 0; i < t / 2 - 1; ++i)
+            {
+                int tmp = GetMin(nums1, nums2);
+            }
 
-        return median;
+            return (double)(GetMin(nums1, nums2) + GetMin(nums1, nums2)) / 2;
+        }
+        else
+        {
+            for (int i = 0; i < t / 2; ++i)
+            {
+                int tmp = GetMin(nums1, nums2);
+            }
+
+            return GetMin(nums1, nums2);
+        }
     }
 
-    public int GetMin()
+    private int GetMin(int[] nums1, int[] nums2)
     {
-        
+        if (p1 < nums1.Length && p2 < nums2.Length)
+        {
+            if (nums1[p1] < nums2[p2])
+            {
+                return nums1[p1++];
+            }
+            else
+            {
+                return nums2[p2++];
+            }
+        }
+        else if (p1 < nums1.Length)
+        {
+            return nums1[p1++];
+        }
+        else if (p2 < nums2.Length)
+        {
+            return nums2[p2++];
+        }
+
+        return -1;
     }
 }
